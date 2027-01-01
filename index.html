@@ -10,49 +10,59 @@
 <meta property="og:title" content="UrbanKart — Fashion &amp; Electronics Online Store">
 <meta property="og:description" content="Shop men, women, electronics and home products online. Cash on Delivery, JazzCash &amp; EasyPaisa accepted. Demo Website By Ruffy Web Studio.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://picsum.photos/seed/urbankart-hero/1200/630">
+<meta property="og:image" content="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&q=80">
 <meta property="og:url" content="https://ruffy-web-studio.github.io/ruffy-web-studio-website/demo-wordpress-shopify.html">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="https://picsum.photos/seed/urbankart-logo/64/64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--ink:#141414;--muted:#6b7280;--brand:#111827;--accent:#e11d48;--accent2:#f59e0b;--bg:#f8fafc;--card:#fff;--line:#e5e7eb;--green:#16a34a}
-body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+:root{--ink:#101828;--muted:#667085;--brand:#0f5132;--accent:#16a34a;--amber:#f59e0b;--bg:#f8faf8;--card:#fff;--line:#e5e7eb;--green:#16a34a}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
 .topbar{background:var(--brand);color:#fff;font-size:.82rem;text-align:center;padding:8px 12px}
-.topbar b{color:#fbbf24}
-/* demo badge */
-.demo-badge{position:fixed;top:52px;right:12px;z-index:900;background:#e11d48;color:#fff;font-weight:800;font-size:.8rem;padding:7px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-/* header */
+.topbar b{color:#fde68a}
+.demo-badge{position:fixed;top:52px;right:12px;z-index:900;background:var(--accent);color:#fff;font-weight:800;font-size:.8rem;padding:7px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 header.site{position:sticky;top:0;z-index:800;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(0,0,0,.05)}
 .hrow{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
-.logo{font-size:1.6rem;font-weight:900;letter-spacing:-.5px;white-space:nowrap;text-decoration:none}
+.logo{font-size:1.6rem;font-weight:800;letter-spacing:-.5px;white-space:nowrap;text-decoration:none}
 .logo span{color:var(--accent)}
 .search{flex:1;min-width:200px;display:flex;border:2px solid var(--brand);border-radius:999px;overflow:hidden}
-.search input{flex:1;border:0;padding:10px 16px;font-size:.95rem;outline:none}
+.search input{flex:1;border:0;padding:10px 16px;font-size:.95rem;outline:none;font-family:inherit}
 .search button{border:0;background:var(--brand);color:#fff;padding:0 20px;font-weight:700;cursor:pointer}
-.cart-btn{position:relative;border:2px solid var(--brand);background:#fff;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:8px}
+.cart-btn{position:relative;border:2px solid var(--brand);background:#fff;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:8px;font-family:inherit}
 .cart-count{position:absolute;top:-9px;right:-6px;background:var(--accent);color:#fff;min-width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.75rem;padding:0 5px}
 nav.cats{display:flex;gap:8px;padding:0 0 12px;flex-wrap:wrap}
-nav.cats button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-weight:700;cursor:pointer}
+nav.cats button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-weight:700;cursor:pointer;font-family:inherit}
 nav.cats button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
-/* hero */
-.hero{position:relative;border-radius:20px;overflow:hidden;margin:22px 0}
-.hero img{width:100%;height:380px;object-fit:cover}
-.hero-txt{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.15));color:#fff;display:flex;flex-direction:column;justify-content:center;padding:34px}
-.hero-txt h1{font-size:2.4rem;line-height:1.1;max-width:520px}
-.hero-txt p{margin:12px 0 20px;max-width:480px;color:#e5e7eb}
-.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:12px 26px;font-weight:800;cursor:pointer;text-decoration:none;font-size:.95rem}
+/* Hero: split layout with photo card */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;margin:26px 0}
+.hero-txt h1{font-size:2.5rem;line-height:1.1;letter-spacing:-.02em}
+.hero-txt h1 span{color:var(--accent)}
+.hero-txt p{margin:14px 0 22px;max-width:480px;color:var(--muted);font-size:1.05rem}
+.hero-img{border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(16,24,40,.18);position:relative}
+.hero-img img{width:100%;height:360px;object-fit:cover}
+.hero-img .tag{position:absolute;top:14px;left:14px;background:var(--amber);color:#101828;font-weight:800;font-size:.8rem;padding:6px 12px;border-radius:999px}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:12px 26px;font-weight:800;cursor:pointer;text-decoration:none;font-size:.95rem;font-family:inherit}
 .btn.dark{background:var(--brand)}
 .btn.ghost{background:#fff;color:var(--brand);border:2px solid var(--brand)}
-/* filters */
+/* Flash sale countdown */
+.flash{background:var(--ink);color:#fff;border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.flash b{font-size:1.05rem}
+.flash b span{color:#fde68a}
+.flash .cd{display:flex;gap:10px;text-align:center}
+.flash .cd div{background:#1d2939;border-radius:10px;padding:8px 14px;min-width:64px}
+.flash .cd b{display:block;font-size:1.3rem;color:#fde68a}
+.flash .cd span{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:#98a2b3}
+/* Filters */
 .filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:20px}
 .filters label{font-weight:700;font-size:.9rem}
-.filters select{padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-size:.92rem;background:#fff}
+.filters select{padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-size:.92rem;background:#fff;font-family:inherit}
 #resultCount{margin-left:auto;color:var(--muted);font-size:.9rem}
-/* grid */
+/* Grid */
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
 .card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.10)}
@@ -65,10 +75,10 @@ nav.cats button.active{background:var(--brand);color:#fff;border-color:var(--bra
 .stars{color:#f59e0b;letter-spacing:1px;font-size:.9rem}
 .stars small{color:var(--muted);letter-spacing:0}
 .price-row{display:flex;align-items:baseline;gap:8px}
-.price{font-size:1.15rem;font-weight:900}
+.price{font-size:1.15rem;font-weight:800}
 .old{color:var(--muted);text-decoration:line-through;font-size:.9rem}
 .opts{display:flex;gap:6px;flex-wrap:wrap}
-.opts button{border:1px solid var(--line);background:#f9fafb;border-radius:8px;padding:4px 10px;font-size:.8rem;cursor:pointer}
+.opts button{border:1px solid var(--line);background:#f9fafb;border-radius:8px;padding:4px 10px;font-size:.8rem;cursor:pointer;font-family:inherit}
 .opts button.sel{background:var(--brand);color:#fff;border-color:var(--brand)}
 .swatches{display:flex;gap:7px}
 .swatches button{width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}
@@ -76,7 +86,7 @@ nav.cats button.active{background:var(--brand);color:#fff;border-color:var(--bra
 .card-actions{margin-top:auto;display:flex;gap:8px}
 .card-actions .btn{flex:1;padding:10px 8px;font-size:.88rem;text-align:center}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
-/* sections */
+/* Sections */
 section.block{padding:44px 0}
 .sec-head{text-align:center;max-width:640px;margin:0 auto 28px}
 .sec-head h2{font-size:1.8rem;margin-bottom:8px}
@@ -86,11 +96,11 @@ section.block{padding:44px 0}
 .svc .ic{font-size:1.7rem}
 .svc h3{margin:10px 0 6px;font-size:1.05rem}
 .svc p{color:var(--muted);font-size:.93rem}
-/* video */
+/* Video */
 .video-box{background:#000;border-radius:20px;overflow:hidden}
 .video-box video{width:100%;display:block;max-height:520px}
-.video-cap{background:#111827;color:#fff;padding:16px 20px;border-radius:0 0 20px 20px;margin-top:-6px}
-/* blog */
+.video-cap{background:#101828;color:#fff;padding:16px 20px;border-radius:0 0 20px 20px;margin-top:-6px}
+/* Blog */
 .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .blog-grid article{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .blog-grid article img{width:100%;height:170px;object-fit:cover}
@@ -98,18 +108,18 @@ section.block{padding:44px 0}
 .blog-grid article h3{font-size:1.02rem;margin-bottom:6px}
 .blog-grid article p{color:var(--muted);font-size:.9rem}
 .blog-grid article time{font-size:.8rem;color:var(--accent);font-weight:700}
-/* included */
+/* Included */
 .inc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .inc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:12px}
 .inc .tick{flex:none;width:26px;height:26px;border-radius:50%;background:#dcfce7;color:var(--green);display:flex;align-items:center;justify-content:center;font-weight:900}
 .inc b{display:block;font-size:.95rem}
 .inc span{color:var(--muted);font-size:.88rem}
-/* share */
+/* Share */
 .share{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;margin-top:34px;padding:18px;border:1px dashed var(--accent);border-radius:16px;background:#fff}
 .share span{font-weight:800}
 .share a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:9px 16px;border-radius:999px;font-weight:700;font-size:.9rem;color:#fff;text-decoration:none}
 .share a.fb{background:#1877f2}.share a.x{background:#111}.share a.wa{background:#25d366}.share a.ig{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)}
-/* map + forms */
+/* Map + forms */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
 .map-box,.form-box{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .map-box iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
@@ -126,8 +136,8 @@ section.block{padding:44px 0}
 .news-box h3{font-size:1.3rem;margin-bottom:6px}
 .news-box p{color:#d1d5db;margin-bottom:16px}
 .news-box form{display:flex;gap:10px;max-width:480px;margin:0 auto;flex-wrap:wrap;justify-content:center}
-.news-box input{flex:1;min-width:220px;border:0;border-radius:999px;padding:12px 18px;font-size:.95rem}
-/* footer */
+.news-box input{flex:1;min-width:220px;border:0;border-radius:999px;padding:12px 18px;font-size:.95rem;font-family:inherit}
+/* Footer */
 footer{background:#0b1220;color:#cbd5e1;padding:44px 0 26px;margin-top:20px}
 .foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 footer h4{color:#fff;margin-bottom:12px}
@@ -135,7 +145,7 @@ footer p,footer a{font-size:.92rem}
 footer a{color:#93c5fd;text-decoration:none}
 footer a:hover{text-decoration:underline}
 .credit{text-align:center;border-top:1px solid #1e293b;margin-top:30px;padding-top:18px;color:#fff;font-weight:800}
-/* drawer / modal */
+/* Drawer / modal */
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:950;display:none}
 .overlay.show{display:block}
 .drawer{position:fixed;top:0;right:0;height:100%;width:400px;max-width:92vw;background:#fff;z-index:1000;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.2)}
@@ -173,17 +183,17 @@ footer a:hover{text-decoration:underline}
 .checkout-card p.sub{color:var(--muted);font-size:.9rem;margin-bottom:16px}
 .pay-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .pay-opt{border:2px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;font-weight:700;font-size:.92rem;text-align:center}
-.pay-opt.sel{border-color:var(--accent);background:#fff1f2}
+.pay-opt.sel{border-color:var(--accent);background:#f0fdf4}
 .confirm{text-align:center;padding:10px 0}
 .confirm .big{font-size:2.6rem;color:var(--green)}
 .confirm h3{font-size:1.4rem;margin:8px 0}
 .order-no{display:inline-block;background:#f1f5f9;border:1px dashed var(--brand);border-radius:10px;padding:10px 20px;font-weight:900;font-size:1.15rem;margin:12px 0}
-.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:#111827;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;z-index:1100;opacity:0;pointer-events:none;transition:.25s}
+.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:#101828;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;z-index:1100;opacity:0;pointer-events:none;transition:.25s}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 .wa-float{position:fixed;bottom:20px;right:20px;z-index:900;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.3)}
 .wa-float svg{width:32px;height:32px;fill:#fff}
-@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.svc-grid,.blog-grid,.inc-grid{grid-template-columns:repeat(2,1fr)}.split,.foot-grid{grid-template-columns:1fr}.qv{grid-template-columns:1fr}.hero-txt h1{font-size:1.8rem}.hero img{height:300px}}
-@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr)}.svc-grid,.blog-grid,.inc-grid{grid-template-columns:1fr}.hero img{height:250px}.hero-txt h1{font-size:1.45rem}.demo-badge{top:auto;bottom:88px}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.svc-grid,.blog-grid,.inc-grid{grid-template-columns:repeat(2,1fr)}.split,.foot-grid{grid-template-columns:1fr}.qv{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.hero-txt h1{font-size:1.9rem}.hero-img img{height:280px}}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr)}.svc-grid,.blog-grid,.inc-grid{grid-template-columns:1fr}.demo-badge{top:auto;bottom:88px}}
 </style>
 </head>
 <body>
@@ -212,13 +222,25 @@ footer a:hover{text-decoration:underline}
 
 <main class="wrap">
   <section class="hero">
-    <img src="https://picsum.photos/seed/urbankart-hero/1200/600" alt="UrbanKart — fashion and electronics online store in Pakistan">
     <div class="hero-txt">
-      <h1>Shop Fashion &amp; Electronics, Delivered To Your Door</h1>
+      <h1>Shop Fashion &amp; Electronics, <span>Delivered To Your Door</span></h1>
       <p>Trendy clothes, smart gadgets and home essentials — quality checked, fairly priced, with cash on delivery across Pakistan.</p>
-      <div><a class="btn" href="#shop">Shop Now</a></div>
+      <div><a class="btn" href="#shop">Shop Now</a> <a class="btn ghost" href="#services">Why UrbanKart</a></div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&q=80" alt="UrbanKart — fashion and electronics online store in Pakistan">
+      <span class="tag">New Season Arrivals</span>
     </div>
   </section>
+
+  <div class="flash">
+    <b>⚡ Flash Sale — up to 40% off selected items <span>ends tonight at midnight</span></b>
+    <div class="cd">
+      <div><b id="cdH">00</b><span>Hours</span></div>
+      <div><b id="cdM">00</b><span>Mins</span></div>
+      <div><b id="cdS">00</b><span>Secs</span></div>
+    </div>
+  </div>
 
   <section id="shop">
     <div class="filters">
@@ -257,7 +279,7 @@ footer a:hover{text-decoration:underline}
   <section class="block" id="video" style="padding-top:0">
     <div class="sec-head"><h2>See UrbanKart In Action</h2><p>A quick look at how we pack, check and dispatch every order with care.</p></div>
     <div class="video-box">
-      <video controls preload="metadata" poster="https://picsum.photos/seed/urbankart-video/1200/675" src="https://videos.pexels.com/video-files/3196344/3196344-uhd_2560_1440_25fps.mp4">
+      <video controls preload="metadata" poster="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1600&q=80" src="https://assets.mixkit.co/videos/15901/15901-720.mp4">
         Your browser does not support the video tag.
       </video>
     </div>
@@ -268,15 +290,15 @@ footer a:hover{text-decoration:underline}
     <div class="sec-head"><h2>From The UrbanKart Blog</h2><p>Style tips, gadget guides and shopping advice — new posts every week.</p></div>
     <div class="blog-grid">
       <article>
-        <img src="https://picsum.photos/seed/urbankart-blog1/600/340" alt="Winter fashion guide">
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&q=80" alt="Winter fashion clothes on a rack">
         <div><time>20 Dec 2026</time><h3>Winter Fashion Guide: 5 Looks That Work In Pakistan</h3><p>Layer smart, stay warm and look sharp — our stylist picks the winter essentials every wardrobe needs this season.</p></div>
       </article>
       <article>
-        <img src="https://picsum.photos/seed/urbankart-blog2/600/340" alt="Choosing wireless earbuds">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1600&q=80" alt="Choosing wireless earbuds and headphones">
         <div><time>14 Dec 2026</time><h3>How To Choose Wireless Earbuds Without Wasting Money</h3><p>Battery, sound quality, fit and warranty — the four things to check before you buy your next pair of earbuds.</p></div>
       </article>
       <article>
-        <img src="https://picsum.photos/seed/urbankart-blog3/600/340" alt="Home decor on a budget">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80" alt="Home decor with a stylish chair">
         <div><time>06 Dec 2026</time><h3>Home Decor On A Budget: Small Changes, Big Difference</h3><p>A new lamp, fresh cushions and one statement piece — simple upgrades that make any room feel brand new.</p></div>
       </article>
     </div>
@@ -349,11 +371,11 @@ footer a:hover{text-decoration:underline}
       </div>
       <div>
         <h4>Built By Ruffy Web Studio</h4>
-        <p><a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener">Hire Me on Fiverr</a><br><a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a><br><a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener">Instagram @ruffy_web_studio</a><br><a href="https://wa.me/923053702871" target="_blank" rel="noopener">WhatsApp</a><br><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Official Website</a></p>
+        <p><a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener">Hire Me on Fiverr</a><br><a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a><br><a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener">Instagram @ruffy_web_studio</a><br><a href="https://wa.me/923053702871" target="_blank" rel="noopener">WhatsApp +92 305 3702871</a><br><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Official Website</a></p>
       </div>
     </div>
     <p class="credit">Demo Website By Ruffy Web Studio</p>
-    <p style="text-align:center;font-size:.82rem;margin-top:8px">&copy; 2026 UrbanKart (Demo). All product photos are placeholders.</p>
+    <p style="text-align:center;font-size:.82rem;margin-top:8px">&copy; 2026 UrbanKart (Demo). All product photos are real curated photos.</p>
   </div>
 </footer>
 
@@ -425,20 +447,20 @@ footer a:hover{text-decoration:underline}
 
 <script>
 var PRODUCTS = [
-  {id:1, name:"Men's Classic Cotton Kurta", cat:"Men", price:2499, old:3499, rating:4.5, reviews:132, img:"https://picsum.photos/seed/urbankart-kurta/600/600", sizes:["S","M","L","XL"], colors:["#ffffff","#1e3a5f","#7c2d12"], desc:"Soft breathable cotton kurta with a classic collar — perfect for everyday wear and festive occasions."},
-  {id:2, name:"Men's Running Shoes", cat:"Men", price:4999, old:6999, rating:4.7, reviews:214, img:"https://picsum.photos/seed/urbankart-shoes/600/600", sizes:["40","41","42","43","44"], colors:["#111111","#e11d48","#f8fafc"], desc:"Lightweight running shoes with cushioned soles and breathable mesh — built for comfort all day long."},
-  {id:3, name:"Men's Leather Wallet", cat:"Men", price:1499, old:0, rating:4.3, reviews:89, img:"https://picsum.photos/seed/urbankart-wallet/600/600", sizes:["One Size"], colors:["#7c2d12","#111111"], desc:"Genuine leather bifold wallet with 8 card slots, 2 currency pockets and RFID protection."},
-  {id:4, name:"Women's Floral Lawn Suit", cat:"Women", price:3299, old:4499, rating:4.8, reviews:187, img:"https://picsum.photos/seed/urbankart-lawn/600/600", sizes:["S","M","L"], colors:["#ec4899","#0ea5e9","#f59e0b"], desc:"Fresh floral-print lawn 3-piece suit with a soft dupatta — cool, comfortable and elegant for summer."},
-  {id:5, name:"Women's Handbag", cat:"Women", price:2799, old:3999, rating:4.6, reviews:156, img:"https://picsum.photos/seed/urbankart-handbag/600/600", sizes:["One Size"], colors:["#111111","#be185d","#92400e"], desc:"Stylish everyday handbag with a spacious main pocket, inner zip and adjustable shoulder strap."},
-  {id:6, name:"Women's Sneakers", cat:"Women", price:3999, old:0, rating:4.4, reviews:98, img:"https://picsum.photos/seed/urbankart-sneakers/600/600", sizes:["36","37","38","39","40"], colors:["#f8fafc","#ec4899","#0ea5e9"], desc:"Comfortable white sneakers with a soft insole — pairs with jeans, kurtis and everything in between."},
-  {id:7, name:"Wireless Bluetooth Earbuds", cat:"Electronics", price:3499, old:5499, rating:4.6, reviews:342, img:"https://picsum.photos/seed/urbankart-earbuds/600/600", sizes:["One Size"], colors:["#111111","#f8fafc"], desc:"True wireless earbuds with deep bass, 24-hour total playtime and a fast-charging case."},
-  {id:8, name:"Smart Watch Series X", cat:"Electronics", price:8999, old:12999, rating:4.7, reviews:276, img:"https://picsum.photos/seed/urbankart-watch/600/600", sizes:["One Size"], colors:["#111111","#1e3a5f","#e11d48"], desc:"Smartwatch with a bright AMOLED display, heart-rate tracking, sleep monitor and 7-day battery life."},
-  {id:9, name:"Portable Bluetooth Speaker", cat:"Electronics", price:4499, old:0, rating:4.5, reviews:167, img:"https://picsum.photos/seed/urbankart-speaker/600/600", sizes:["One Size"], colors:["#111111","#0ea5e9"], desc:"Compact waterproof speaker with rich bass and 12 hours of playtime — perfect for home and travel."},
-  {id:10, name:"Ceramic Dinner Set — 24 Pcs", cat:"Home", price:6999, old:9999, rating:4.8, reviews:121, img:"https://picsum.photos/seed/urbankart-dinner/600/600", sizes:["24 Pcs"], colors:["#f8fafc","#1e3a5f"], desc:"Elegant 24-piece ceramic dinner set for 6 people — chip-resistant, microwave safe and easy to clean."},
-  {id:11, name:"Table Lamp — Modern Design", cat:"Home", price:1999, old:2999, rating:4.2, reviews:64, img:"https://picsum.photos/seed/urbankart-lamp/600/600", sizes:["One Size"], colors:["#f59e0b","#111111","#f8fafc"], desc:"Warm-glow modern table lamp with a fabric shade — adds a cosy touch to any bedroom or study table."},
-  {id:12, name:"Cotton Bed Sheet Set", cat:"Home", price:2799, old:0, rating:4.6, reviews:143, img:"https://picsum.photos/seed/urbankart-bedsheet/600/600", sizes:["Single","Double","King"], colors:["#0ea5e9","#ec4899","#16a34a"], desc:"Soft 100% cotton bed sheet set with 2 pillow covers — colour-fast, breathable and machine washable."},
-  {id:13, name:"Men's Denim Jacket", cat:"Men", price:3999, old:5499, rating:4.5, reviews:77, img:"https://picsum.photos/seed/urbankart-denim/600/600", sizes:["M","L","XL"], colors:["#1e3a5f","#111111"], desc:"Classic-fit denim jacket with button front and chest pockets — a timeless layer for every season."},
-  {id:14, name:"Women's Embroidered Shawl", cat:"Women", price:1899, old:2599, rating:4.4, reviews:93, img:"https://picsum.photos/seed/urbankart-shawl/600/600", sizes:["One Size"], colors:["#7c2d12","#16a34a","#be185d"], desc:"Soft embroidered winter shawl with a fine finish — warm, light and easy to carry all day."}
+  {id:1, name:"Men's Classic White T-Shirt", cat:"Men", price:2499, old:3499, rating:4.5, reviews:132, img:"https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=1600&q=80", sizes:["S","M","L","XL"], colors:["#ffffff","#1e3a5f","#7c2d12"], desc:"Soft breathable cotton T-shirt with a classic crew neck — perfect for everyday wear."},
+  {id:2, name:"Men's Running Shoes", cat:"Men", price:4999, old:6999, rating:4.7, reviews:214, img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1600&q=80", sizes:["40","41","42","43","44"], colors:["#111111","#e11d48","#f8fafc"], desc:"Lightweight running shoes with cushioned soles and breathable mesh — built for comfort all day long."},
+  {id:3, name:"Men's Leather Wallet", cat:"Men", price:1499, old:0, rating:4.3, reviews:89, img:"https://images.unsplash.com/photo-1627123424574-724758594e93?w=1600&q=80", sizes:["One Size"], colors:["#7c2d12","#111111"], desc:"Genuine leather bifold wallet with 8 card slots, 2 currency pockets and RFID protection."},
+  {id:4, name:"Women's Floral Lawn Suit", cat:"Women", price:3299, old:4499, rating:4.8, reviews:187, img:"https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1600&q=80", sizes:["S","M","L"], colors:["#ec4899","#0ea5e9","#f59e0b"], desc:"Fresh floral-print lawn 3-piece suit with a soft dupatta — cool, comfortable and elegant for summer."},
+  {id:5, name:"Women's Handbag", cat:"Women", price:2799, old:3999, rating:4.6, reviews:156, img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=1600&q=80", sizes:["One Size"], colors:["#111111","#be185d","#92400e"], desc:"Stylish everyday handbag with a spacious main pocket, inner zip and adjustable shoulder strap."},
+  {id:6, name:"Women's Sneakers", cat:"Women", price:3999, old:0, rating:4.4, reviews:98, img:"https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=1600&q=80", sizes:["36","37","38","39","40"], colors:["#f8fafc","#ec4899","#0ea5e9"], desc:"Comfortable white sneakers with a soft insole — pairs with jeans, kurtis and everything in between."},
+  {id:7, name:"Wireless Bluetooth Earbuds", cat:"Electronics", price:3499, old:5499, rating:4.6, reviews:342, img:"https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=1600&q=80", sizes:["One Size"], colors:["#111111","#f8fafc"], desc:"True wireless earbuds with deep bass, 24-hour total playtime and a fast-charging case."},
+  {id:8, name:"Smart Watch Series X", cat:"Electronics", price:8999, old:12999, rating:4.7, reviews:276, img:"https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=1600&q=80", sizes:["One Size"], colors:["#111111","#1e3a5f","#e11d48"], desc:"Smartwatch with a bright AMOLED display, heart-rate tracking, sleep monitor and 7-day battery life."},
+  {id:9, name:"Portable Bluetooth Speaker", cat:"Electronics", price:4499, old:0, rating:4.5, reviews:167, img:"https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=1600&q=80", sizes:["One Size"], colors:["#111111","#0ea5e9"], desc:"Compact waterproof speaker with rich bass and 12 hours of playtime — perfect for home and travel."},
+  {id:10, name:"Ceramic Dinner Set — 24 Pcs", cat:"Home", price:6999, old:9999, rating:4.8, reviews:121, img:"https://images.unsplash.com/photo-1603199506016-b9a594b593c0?w=1600&q=80", sizes:["24 Pcs"], colors:["#f8fafc","#1e3a5f"], desc:"Elegant 24-piece ceramic dinner set for 6 people — chip-resistant, microwave safe and easy to clean."},
+  {id:11, name:"Table Lamp — Modern Design", cat:"Home", price:1999, old:2999, rating:4.2, reviews:64, img:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=1600&q=80", sizes:["One Size"], colors:["#f59e0b","#111111","#f8fafc"], desc:"Warm-glow modern table lamp with a fabric shade — adds a cosy touch to any bedroom or study table."},
+  {id:12, name:"Cotton Bed Sheet Set", cat:"Home", price:2799, old:0, rating:4.6, reviews:143, img:"https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=1600&q=80", sizes:["Single","Double","King"], colors:["#0ea5e9","#ec4899","#16a34a"], desc:"Soft 100% cotton bed sheet set with 2 pillow covers — colour-fast, breathable and machine washable."},
+  {id:13, name:"Men's Classic White Sweatshirt", cat:"Men", price:3999, old:5499, rating:4.5, reviews:77, img:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=1600&q=80", sizes:["M","L","XL"], colors:["#1e3a5f","#111111"], desc:"Classic-fit white sweatshirt with a soft fleece lining — a timeless layer for every season."},
+  {id:14, name:"Women's Floral Summer Dress", cat:"Women", price:1899, old:2599, rating:4.4, reviews:93, img:"https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=1600&q=80", sizes:["One Size"], colors:["#7c2d12","#16a34a","#be185d"], desc:"Light floral summer dress with a flattering fit — cool, comfortable and elegant for warm days."}
 ];
 var cart = [];
 var activeCat = "All";
@@ -487,7 +509,7 @@ function renderProducts(){
   if(!list.length){ grid.innerHTML = '<p class="empty">No products match your search. Try another keyword or category.</p>'; return; }
   grid.innerHTML = list.map(function(p){
     var off = discountPct(p);
-    return '<article class="card">' +
+    return '<div class="card">' +
       '<div class="thumb" onclick="openQuickView('+p.id+')">' +
         '<img src="'+p.img+'" alt="'+p.name+'" loading="lazy">' +
         (off ? '<span class="badge-off">-'+off+'%</span>' : '') +
@@ -499,7 +521,7 @@ function renderProducts(){
       '<div class="swatches">' + p.colors.map(function(c,i){return '<button type="button" aria-label="Colour option" style="background:'+c+'" class="'+(i===0?'sel':'')+'" onclick="pickSwatch(this)"></button>';}).join("") + '</div>' +
       '<div class="card-actions"><button class="btn ghost" type="button" onclick="openQuickView('+p.id+')">Quick View</button>' +
       '<button class="btn" type="button" onclick="addToCart('+p.id+',this)">Add To Cart</button></div>' +
-      '</div></article>';
+      '</div></div>';
   }).join("");
 }
 function pickOpt(btn){
@@ -582,7 +604,7 @@ function openQuickView(pid){
   var off = discountPct(p);
   document.getElementById("qvContent").innerHTML =
     '<img src="'+p.img+'" alt="'+p.name+'">' +
-    '<div class="qv-body"><span class="badge-cat" style="position:static;background:#f1f5f9;color:#111827">'+p.cat+'</span>' +
+    '<div class="qv-body"><span class="badge-cat" style="position:static;background:#f1f5f9;color:#101828">'+p.cat+'</span>' +
     '<h3 style="margin-top:10px">'+p.name+'</h3>' +
     '<div class="stars">'+stars(p.rating)+' <small>'+p.rating+' ('+p.reviews+' reviews)</small></div>' +
     '<div class="price-row" style="margin-top:8px"><span class="price" style="font-size:1.4rem">'+fmt(p.price)+'</span>' + (p.old ? '<span class="old">'+fmt(p.old)+'</span>' : '') + (off ? '<span class="badge-off" style="position:static">-'+off+'%</span>' : '') + '</div>' +
@@ -684,6 +706,15 @@ document.getElementById("newsForm").addEventListener("submit", function(e){
   document.getElementById("newsOk").style.display = "block";
   this.reset();
 });
+function tickFlash(){
+  var now=new Date();
+  var end=new Date(now); end.setHours(23,59,59,999);
+  var s=Math.max(0,Math.floor((end-now)/1000));
+  document.getElementById('cdH').textContent=String(Math.floor(s/3600)).padStart(2,'0');
+  document.getElementById('cdM').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');
+  document.getElementById('cdS').textContent=String(s%60).padStart(2,'0');
+}
+tickFlash(); setInterval(tickFlash,1000);
 renderProducts();
 updateCart();
 </script>
